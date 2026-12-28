@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "msquiz-readonly": {
+      "command": ".venv/bin/python",
+      "args": [
+        "-m",
+        "mcp_server.msquiz_mcp",
+        "--transport",
+        "stdio",
+        "--db",
+        "../MSQUIZ/MSQUIZ/db.sqlite3"
+      ],
+      "env": {
+        "MSQUIZ_DB_PATH": "../MSQUIZ/MSQUIZ/db.sqlite3",
+        "PYTHONPATH": ".",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

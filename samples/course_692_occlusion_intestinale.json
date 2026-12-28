@@ -1,0 +1,314 @@
+{
+  "course_id": 692,
+  "module": "Unité Gastrologie",
+  "title": "L'occlusion intestinale",
+  "year": "3ème Année",
+  "overview_mindmap": {
+    "root": {
+      "label": "Occlusion intestinale aiguë",
+      "children": [
+        {
+          "label": "Mécanismes (OIA)",
+          "children": [
+            { "label": "Mécanique (90-95%)" },
+            { "label": "Obstruction vs Strangulation" },
+            { "label": "Fonctionnelle (5-10%)" }
+          ]
+        },
+        {
+          "label": "Conséquences",
+          "children": [
+            { "label": "Distension + 3e secteur" },
+            { "label": "Troubles hydro-électrolytiques" },
+            { "label": "Translocation & PIA" }
+          ]
+        },
+        {
+          "label": "Diagnostic",
+          "children": [
+            { "label": "Quatuor clinique" },
+            { "label": "ASP : NHA, pneumopéritoine" },
+            { "label": "TDM : examen référence" }
+          ]
+        },
+        {
+          "label": "Prise en charge",
+          "children": [
+            { "label": "Aspiration + remplissage" },
+            { "label": "Chirurgie si strangulation" },
+            { "label": "Lever obstacle / résection" }
+          ]
+        }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "heading": "Définition, Épidémiologie et Rappel Physiologique",
+      "blocks": [
+        {
+          "type": "key_points",
+          "title": "Données fondamentales du cours",
+          "items": [
+            {
+              "text": "**Définition** : l'OIA est un **arrêt brutal et complet du transit intestinal**, avec distension intestinale en amont de l'obstacle.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Urgence médico-chirurgicale** : 3e cause de douleur abdominale aiguë après l'appendicite et la cholécystite aiguë.",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            },
+            {
+              "text": "**Siège** : les occlusions du **grêle** sont **3 à 4 fois** plus fréquentes que les occlusions **coliques**.",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            },
+            {
+              "text": "**Répartition des mécanismes** : occlusion **mécanique** dans **90–95%** des cas (obstacle intra- ou extra-luminal) ; occlusion **fonctionnelle** dans **5–10%** (arrêt du péristaltisme, sans obstacle anatomique).",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Flux hydrique digestif** : environ **9 L/j** entrent dans le tube digestif ; **90%** sont absorbés par le grêle (6,5 m), **500 cc** gagnent le côlon (1,5 m) qui en absorbe **350 cc**, laissant **150 cc** dans les fèces.",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            },
+            {
+              "text": "**Paroi digestive** : **4 couches** — muqueuse (protection, absorption), sous-muqueuse (élasticité, vaisseaux, plexus), musculeuse (circulaire interne + longitudinale), séreuse.",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Classification et Mécanismes Physiopathologiques",
+      "blocks": [
+        {
+          "type": "comparison_table",
+          "title": "Les grands mécanismes d'occlusion intestinale",
+          "headers": ["Type d'OIA", "Mécanisme", "Atteinte vasculaire", "Étiologies clés"],
+          "rows": [
+            [
+              "Mécanique par obstruction",
+              "Obstacle endoluminal, pariétal ou compression extrinsèque",
+              "Absente au début (risque tardif par distension)",
+              "**Grêle** : iléus biliaire, phyto/trichobézoard, ascaridiose, sténose, atrésie. **Côlon** : **adénocarcinome** +++, fécalome, corps étranger, bride lâche"
+            ],
+            [
+              "Mécanique par strangulation",
+              "Striction de l'anse intestinale **ET** de son méso",
+              "**Précoce et directe** → ischémie, sphacèle, nécrose",
+              "Étranglement herniaire, **volvulus** (rotation sur l'axe du méso), **invagination intestinale aiguë** (télescopage), bride péritonéale serrée"
+            ],
+            [
+              "Fonctionnelle (5 à 10%)",
+              "Anomalie de contractilité sans obstacle anatomique vrai",
+              "Variable (possible si cause ischémique)",
+              "**Réflexe** (péritonite, lithiase urétérale, pancréatite, fracture du rachis) ; **métabolique** (hypokaliémie, acidose, diabète, hypothyroïdie, médicaments) ; ischémie artérielle/veineuse"
+            ]
+          ]
+        },
+        {
+          "type": "key_points",
+          "title": "Précisions étiologiques fréquentes en QCM",
+          "items": [
+            {
+              "text": "**Siège** : occlusion **haute** = duodénum, jéjunum et iléon (grêle) ; occlusion **basse** = côlon et rectum.",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            },
+            {
+              "text": "**Bride vs volvulus** : la bride est une **cicatrice fibreuse** (cordelette) post-opératoire autour de laquelle s'enroule l'anse ; le volvulus est la **torsion de l'anse sur l'axe de son propre méso**.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Invagination intestinale aiguë** : occlusion mécanique par **strangulation** (télescopage d'un segment dans le segment d'aval), préférentiellement chez le **nourrisson de sexe masculin**.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Hypokaliémie** : cause classique d'occlusion **fonctionnelle** (iléus paralytique), **jamais** d'occlusion mécanique.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Conséquences Locales et Générales",
+      "blocks": [
+        {
+          "type": "key_points",
+          "title": "De la distension à l'état de choc",
+          "items": [
+            {
+              "text": "**Conséquences locales** : accumulation de liquides et de gaz en amont → **hyperpression** (douleur) → dilatation passive → souffrance anoxique pariétale → hyperperméabilité capillaire et fuite plasmatique (**3e secteur**).",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Troubles hydro-électrolytiques** : **hypochlorémie, hyponatrémie, hypokaliémie**, d'autant plus marquées que les vomissements sont abondants ; la déshydratation et le 3e secteur conduisent au **choc hypovolémique**.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Translocation bactérienne** : pullulation bactérienne + lésion de la barrière muqueuse + baisse des défenses → risque de **sepsis** et de **péritonite** par diffusion ou perforation.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            }
+          ]
+        },
+        {
+          "type": "comparison_table",
+          "title": "Retentissement de l'augmentation de la pression intra-abdominale (PIA)",
+          "headers": ["Système", "Mécanisme principal", "Conséquence clinique"],
+          "rows": [
+            [
+              "Respiratoire",
+              "Refoulement diaphragmatique par le météorisme",
+              "↓ course diaphragmatique, ↓ compliance pulmonaire, effet shunt → insuffisance respiratoire aiguë **RESTRICTIVE**"
+            ],
+            [
+              "Cardiovasculaire",
+              "Compression de la veine cave inférieure",
+              "↓ retour veineux systémique → ↓ débit cardiaque (aggrave le **choc**)"
+            ],
+            [
+              "Rénal & Endocrinien",
+              "Hyperactivité sympathique + ↑ ADH + hypoperfusion",
+              "↓ débit de filtration glomérulaire → **insuffisance rénale aiguë**"
+            ],
+            [
+              "Cérébral",
+              "↓ retour veineux dans la veine cave supérieure",
+              "↑ pression intracrânienne"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Diagnostic Positif (Clinique, Imagerie, Biologie)",
+      "blocks": [
+        {
+          "type": "key_points",
+          "title": "Quatuor clinique et examens",
+          "items": [
+            {
+              "text": "**Quatuor occlusif** : **douleur abdominale** (constante, signe d'alarme vif) ; **vomissements** (alimentaires puis bilieux puis fécaloïdes) ; **arrêt des matières et des gaz** (**2/3** des cas) ; **météorisme** (**3/4** des patients).",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Examen physique ciblé** : cicatrices abdominales, palpation de **tous les orifices herniaires**, **toucher rectal**, signes de péritonite (défense, ventre de bois) et de mauvaise tolérance (choc, déshydratation).",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            },
+            {
+              "text": "**Scanner (TDM)** : **examen de référence** +++ — donne le diagnostic, le siège, l'étiologie et les complications.",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**ASP** : niveaux hydro-aériques (bulles gazeuses, images en arceau) — **grêle** : centraux, plus **larges que hauts** ; **côlon** : périphériques, plus **hauts que larges** ; **pneumopéritoine** = air sous-diaphragmatique (debout).",
+              "is_qcm_high_yield": true,
+              "sources": ["PDF", "QCM"]
+            },
+            {
+              "text": "**Biologie d'urgence** : NFS, ionogramme (kaliémie, natrémie), bilan rénal, gaz du sang (acidose/alcalose), **lactate sérique** (marqueur de souffrance ischémique), hémocultures si sepsis.",
+              "is_qcm_high_yield": false,
+              "sources": ["PDF"]
+            }
+          ]
+        },
+        {
+          "type": "curated_image",
+          "file_path": null,
+          "caption": "Schéma comparatif ASP : niveaux hydro-aériques grêliques (centraux, plus larges que hauts) vs coliques (périphériques, plus hauts que larges) et croissant gazeux sous-diaphragmatique.",
+          "source": "4-occlusion intestinale aigue.pdf — Section V.2 Imagerie (ASP)",
+          "status": "NEEDS_MANUAL_IMAGE"
+        }
+      ]
+    },
+    {
+      "heading": "Prise en Charge Médico-Chirurgicale",
+      "blocks": [
+        {
+          "type": "clinical_algorithm",
+          "title": "Conduite à tenir devant une occlusion intestinale aiguë",
+          "steps": [
+            {
+              "step_id": "1",
+              "label": "**Hospitalisation en milieu chirurgical** et évaluation immédiate",
+              "condition": "Signes de strangulation, péritonite, choc ou souffrance ischémique ?",
+              "action": "Équipe médico-chirurgicale mobilisée : **raccourcir** le temps pré-opératoire si la vitalité intestinale est menacée.",
+              "yes_next": "Courte réanimation puis **chirurgie urgente** (étape 4)",
+              "no_next": "Poursuivre à l'**étape 2**",
+              "is_urgent": true
+            },
+            {
+              "step_id": "2",
+              "label": "**Traitement médical préalable** (réanimation)",
+              "action": "**Aspiration gastrique** +++ et réanimation hydro-électrolytique pour corriger l'hypovolémie (3e secteur) et les troubles ioniques (kaliémie, natrémie)."
+            },
+            {
+              "step_id": "3",
+              "label": "**Confirmation** étiologique et topographique",
+              "condition": "Patient stable pour l'imagerie ?",
+              "action": "**TDM** abdomino-pelvienne (examen de référence) + bilan biologique avec **lactates sériques**. L'échographie garde une place limitée (patients jeunes et minces).",
+              "yes_next": "**Chirurgie** (étape 4) si obstacle mécanique",
+              "no_next": "Traitement étiologique **médical** si occlusion fonctionnelle"
+            },
+            {
+              "step_id": "4",
+              "label": "**Traitement chirurgical** (presque toujours indiqué dans l'OIA mécanique)",
+              "action": "Trois objectifs constants : **(1)** lever l'obstacle ; **(2)** réséquer les segments nécrosés ou douteux ; **(3)** rétablir la continuité digestive immédiatement ou dans un second temps.",
+              "is_urgent": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Pièges QCM Vérifiés (Annales MSQUIZ)",
+      "blocks": [
+        {
+          "type": "qcm_trap",
+          "trap": "Inverser la morphologie des niveaux hydro-aériques à l'ASP, ou attribuer le diagnostic étiologique de référence à l'ASP ou à l'échographie.",
+          "reflex": "**Grêle** = centraux, plus **LARGES** que hauts ; **côlon** = périphériques, plus **HAUTS** que larges. Examen de référence étiologique = **TDM**.",
+          "source_question_ids": [15505]
+        },
+        {
+          "type": "qcm_trap",
+          "trap": "Qualifier l'insuffisance respiratoire aiguë de l'occlusion intestinale de trouble **obstructif** ou chronique.",
+          "reflex": "Mécanisme **RESTRICTIF** par ascension diaphragmatique liée au météorisme ; disparaît après levée chirurgicale de l'obstacle.",
+          "source_question_ids": [15504, 15507]
+        },
+        {
+          "type": "qcm_trap",
+          "trap": "Inclure l'**arrêt des matières et des gaz** parmi les complications évolutives d'une occlusion par strangulation.",
+          "reflex": "C'est un **SIGNE CLINIQUE** de l'occlusion ; les complications sont sphacèle/nécrose, hypokaliémie, IRA et péritonite.",
+          "source_question_ids": [15509]
+        },
+        {
+          "type": "qcm_trap",
+          "trap": "Attribuer un risque rapide de sphacèle à une simple tumeur colique obstructive ou à une hypokaliémie, ou confondre bride et volvulus.",
+          "reflex": "Sphacèle rapide = **STRANGULATION** (volvulus, hernie étranglée, bride serrée). Bride = cordelette cicatricielle post-opératoire ; volvulus = **torsion** de l'anse sur son méso.",
+          "source_question_ids": [15502, 15508, 15510, 15529]
+        },
+        {
+          "type": "qcm_trap",
+          "trap": "Classer l'invagination intestinale aiguë comme occlusion fonctionnelle ou extra-luminale du nouveau-né.",
+          "reflex": "Occlusion **MÉCANIQUE** par strangulation (télescopage), typique du **NOURRISSON** de sexe masculin, pouvant évoluer vers la perforation.",
+          "source_question_ids": [15506, 15511]
+        }
+      ]
+    }
+  ]
+}
